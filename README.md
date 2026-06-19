@@ -4,6 +4,12 @@ StudentStay is a complete, full-stack responsive student housing discoverability
 
 Featuring real-time dynamic filtering, password-secured registration and login, a multi-image gallery carousel, a simulated location map, and an instantaneous shortlist board, the application is built on a decoupled architecture using a **React.js + Bootstrap 5** client-side interface communicating with a server-side **PHP REST API** and a **MySQL** relational database.
 
+## 🚀 Live Demo
+
+You can view the deployed website here:
+
+🔗 https://studentstay-accommodation-platform.vercel.app/
+
 ---
 
 ## Features List
